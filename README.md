@@ -7,7 +7,7 @@ your materials sample fixed pixels from it (bass, treble, DFT, waveform, ColorCh
 
 [![AudioLink for Blender demo render (click to play, 46 s)](docs/demo-poster.jpg)](docs/demo.mp4)
 
-*Render of an audio file driving materials in Blender (left: the live 128×64 AudioLink texture). Click to play.*
+*Render of an audio file driving materials in Blender (left: the live 128×64 AudioLink texture). Click to play. [Full-quality 1080p (35 MB)](https://github.com/WyattFoster2023/audiolink-blender/releases/download/v0.1.0/audiolink-demo-1080p.mp4).*
 
 * **Audio File mode**: deterministic, follows the timeline, exact in F12 / animation renders.
 * **Live Capture mode**: analyses system audio in real time (Spotify, a browser, a game, ...).
