@@ -1,0 +1,41 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "audiolink",
+      "name": "AudioLink",
+      "tagline": "Music-reactive AudioLink texture from files or live audio",
+      "version": "0.1.0",
+      "type": "add-on",
+      "maintainer": "Wyatt Foster",
+      "license": [
+        "SPDX:MIT"
+      ],
+      "blender_version_min": "4.2.0",
+      "website": "https://wyattfoster.com",
+      "copyright": [
+        "2026 Wyatt Foster"
+      ],
+      "permissions": {
+        "files": "Read the audio file you choose and add it to the sequencer",
+        "microphone": "Live mode captures system audio (loopback) to drive the texture"
+      },
+      "tags": [
+        "Animation",
+        "Material",
+        "Sequencer"
+      ],
+      "wheels": [
+        "./wheels/pyaudiowpatch-0.2.12.9-cp311-cp311-win_amd64.whl",
+        "./wheels/pyaudiowpatch-0.2.12.9-cp312-cp312-win_amd64.whl",
+        "./wheels/pyaudiowpatch-0.2.12.9-cp313-cp313-win_amd64.whl",
+        "./wheels/pyaudiowpatch-0.2.12.9-cp314-cp314-win_amd64.whl"
+      ],
+      "archive_url": "./audiolink-0.1.0.zip",
+      "archive_size": 425100,
+      "archive_hash": "sha256:09188b06b9fd43c2d78e8cffcb6d289aeb85a676a7d424110725e0c8d6fba895"
+    }
+  ]
+}
