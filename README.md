@@ -5,6 +5,10 @@ Music-reactive shaders in Blender, driven by the same data layout as
 A numpy re-implementation of AudioLink's shader passes writes a **128×64 float image** called `AudioLink`;
 your materials sample fixed pixels from it (bass, treble, DFT, waveform, ColorChord, ...).
 
+[![AudioLink for Blender demo render (click to play, 46 s)](docs/demo-poster.jpg)](docs/demo.mp4)
+
+*Render of an audio file driving materials in Blender (left: the live 128×64 AudioLink texture). Click to play.*
+
 * **Audio File mode**: deterministic, follows the timeline, exact in F12 / animation renders.
 * **Live Capture mode**: analyses system audio in real time (Spotify, a browser, a game, ...).
 * Runs on Blender 4.2+ (tested on 5.3) on Linux and Windows. File mode needs nothing else.
