@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "audiolink"
+version = "0.1.0"
+name = "AudioLink"
+tagline = "Music-reactive AudioLink texture from files or live audio"
+maintainer = "Wyatt Foster"
+type = "add-on"
+website = "https://wyattfoster.com"
+
+tags = ["Animation", "Material", "Sequencer"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+copyright = ["2026 Wyatt Foster"]
+
+[permissions]
+files = "Read the audio file you choose and add it to the sequencer"
+microphone = "Live mode captures system audio (loopback) to drive the texture"

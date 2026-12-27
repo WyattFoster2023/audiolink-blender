@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy
+      - run: python -m unittest discover -s tests
+      - name: Install Blender
+        run: |
+          curl -sSL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar -xJ -C "$RUNNER_TEMP"
+          echo "BLENDER=$(echo $RUNNER_TEMP/blender-*/blender)" >> "$GITHUB_ENV"
+      - name: Build extension
+        run: python tools/build.py
+      - uses: actions/upload-artifact@v4
+        with: { name: audiolink-extension, path: dist/*.zip }

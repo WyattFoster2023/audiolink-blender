@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+dist/
+src/audiolink/wheels/
+*.blend1
+*.blend@
+# local test material
+Home.wav
+Home.mp3
+*.wav
+*.mp3
+audiolink.blend
